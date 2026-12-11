@@ -3,6 +3,8 @@
 # 🛡️ Fraud Risk Analytics | Flagship Portfolio
 **Decision science · SQL analytics · Interpretable machine learning**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 A reproducible transaction-risk case study, from rule-based screening to validation-selected risk scoring and analyst review prioritization.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -97,4 +99,4 @@ The generator's synthetic labels depend on the same indicators provided to the m
 
 ---
 
-**Shubham Tandale** · [Explore the full analytics portfolio](PORTFOLIO.md)
+**Maintained by Shubham Tandale** · [Explore the full analytics portfolio](PORTFOLIO.md)
