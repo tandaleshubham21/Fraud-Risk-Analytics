@@ -1,0 +1,2 @@
+threshold,test_average_precision,test_roc_auc,test_prevalence,capacity_target,review_cost,miss_cost
+0.10387999344456651,0.13000252621546626,0.7926140258255333,0.03966666666666667,0.1,100,1500

@@ -1,0 +1,4 @@
+channel,volume,alerts,alert_pct,simulated_fraud,detected,flagged_value_inr
+mobile,983,133,13.53,48,22,416595.86
+store,1046,21,2.01,25,1,187236.6
+web,971,125,12.87,46,17,436882.72
