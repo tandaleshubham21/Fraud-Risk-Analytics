@@ -1,0 +1,4 @@
+channel,transactions,simulated_fraud_count,simulated_fraud_pct,total_value_inr
+mobile,643,30,4.67,1237068.02
+web,653,29,4.44,1309492.76
+store,704,9,1.28,1427244.47

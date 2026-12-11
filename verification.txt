@@ -1,0 +1,4 @@
+portfolio_kpis ['transactions', 'total_value_inr', 'simulated_fraud_count', 'simulated_fraud_pct', 'flagged_count', 'flagged_pct'] [(2000, 3973805.25, 68, 3.4, 123, 6.15)]
+channel_risk ['channel', 'transactions', 'simulated_fraud_count', 'simulated_fraud_pct', 'total_value_inr'] [('mobile', 643, 30, 4.67, 1237068.02), ('web', 653, 29, 4.44, 1309492.76), ('store', 704, 9, 1.28, 1427244.47)]
+rule_evaluation ['tp', 'fp', 'tn', 'fn', 'precision', 'recall'] [(20, 103, 1829, 48, 0.1626, 0.2941)]
+PASS: deterministic data, unique IDs, reconciled channel totals and confusion matrix
